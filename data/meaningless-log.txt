@@ -3826,3 +3826,4 @@
 - 2026-12-06T18:06:44.465Z :: documented bug as a feature (1hx7hb)
 - 2026-12-07T00:05:46.553Z :: renamed variable to something worse (hzrady)
 - 2026-12-07T07:50:16.816Z :: hardcoded ambient dread (6uj6w2)
+- 2026-12-07T21:02:12.207Z :: debounced the existential crisis handler (rr7hpc)
