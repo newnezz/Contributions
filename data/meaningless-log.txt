@@ -3838,3 +3838,4 @@
 - 2026-12-12T22:43:34.355Z :: added fallback for existential failure (3c126x)
 - 2026-12-13T09:46:09.606Z :: attuned logger to moon phase (5g3556)
 - 2026-12-14T01:21:26.776Z :: patched the vibes layer (q87epq)
+- 2026-12-14T15:48:48.505Z :: improved error message clarity for ghosts (2a78sa)
