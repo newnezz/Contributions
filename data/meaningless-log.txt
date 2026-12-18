@@ -3850,3 +3850,4 @@
 - 2026-12-17T23:41:11.492Z :: refined whitespace strategy to appease the void (qtflj2)
 - 2026-12-18T02:42:59.005Z :: documented bug as a feature (ub8dzt)
 - 2026-12-18T08:46:15.358Z :: dehydrated the variables (tpg7n1)
+- 2026-12-18T15:22:20.944Z :: normalized ambient semicolons (zdd41f)
