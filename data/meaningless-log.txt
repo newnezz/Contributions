@@ -3848,3 +3848,4 @@
 - 2026-12-17T16:01:24.657Z :: improved startup time by starting earlier (yk7419)
 - 2026-12-17T20:22:18.545Z :: dehydrated the variables (nbvix4)
 - 2026-12-17T23:41:11.492Z :: refined whitespace strategy to appease the void (qtflj2)
+- 2026-12-18T02:42:59.005Z :: documented bug as a feature (ub8dzt)
