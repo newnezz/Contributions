@@ -3886,3 +3886,4 @@
 - 2026-12-25T17:24:45.875Z :: normalized ambient semicolons (p4k0y0)
 - 2026-12-25T21:59:51.399Z :: removed feature everyone imagined (o2one7)
 - 2026-12-26T02:01:32.441Z :: compressed the void (iwehdn)
+- 2026-12-26T08:20:04.597Z :: documented bug as a feature (uq8wa6)
