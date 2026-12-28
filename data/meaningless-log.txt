@@ -3895,3 +3895,4 @@
 - 2026-12-27T14:56:25.250Z :: promoted config to senior engineer (pn0quc)
 - 2026-12-27T19:16:53.003Z :: upgraded the abstract syntax feelings (tflbd6)
 - 2026-12-27T22:53:16.902Z :: normalized ambient semicolons (ykong7)
+- 2026-12-28T02:26:32.856Z :: removed fallback, embrace failure (8hkh8u)
