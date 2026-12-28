@@ -1,6 +1,10 @@
 {
-  "generatedAt": "2026-12-27T22:53:16.931Z",
+  "generatedAt": "2026-12-28T02:26:32.886Z",
   "items": [
+    {
+      "timestamp": "2026-12-28T02:26:32.886Z",
+      "message": "removed fallback, embrace failure (8hkh8u)"
+    },
     {
       "timestamp": "2026-12-27T22:53:16.931Z",
       "message": "normalized ambient semicolons (ykong7)"
@@ -396,10 +400,6 @@
     {
       "timestamp": "2026-11-25T23:16:53.428Z",
       "message": "removed dead code (it deserved it) (7zzjro)"
-    },
-    {
-      "timestamp": "2026-11-25T14:39:50.256Z",
-      "message": "rebased on vibes (yf8h9x)"
     }
   ]
 }
