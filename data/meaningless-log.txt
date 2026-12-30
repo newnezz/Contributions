@@ -3904,3 +3904,4 @@
 - 2026-12-29T23:44:59.647Z :: removed unnecessary existence from codebase (e95ui7)
 - 2026-12-30T03:44:21.682Z :: vibes-checked the entire codebase (gu4x4d)
 - 2026-12-30T11:16:04.545Z :: hardcoded ambient dread (4hj3nf)
+- 2026-12-30T18:27:40.620Z :: improved error messages to be vague (2vkus4)
